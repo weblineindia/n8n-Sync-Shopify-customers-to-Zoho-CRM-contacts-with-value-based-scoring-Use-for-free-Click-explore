@@ -1,0 +1,2 @@
+# n8n-Sync-Shopify-customers-to-Zoho-CRM-contacts-with-value-based-scoring-Use-for-free-Click-explore
+Keep your CRM in sync with every Shopify customer interaction. This **n8n workflow automation** captures new customers and orders, calculates lifetime value and engagement, then creates or updates Zoho CRM contacts automatically. A smart **n8n workflow** for customer data synchronization, CRM enrichment, and eCommerce automation.
